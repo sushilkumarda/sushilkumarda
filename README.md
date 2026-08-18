@@ -3,7 +3,7 @@
 
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=sushilkumarda&label=Profile%20Views&color=0e75b6&style=flat" alt="Profile Views" /> </p>
 
-📧 Email me 👉: **sushilkumarduug@gmail.com** for collaboration, Data Analytics projets, or full-time opportunities.
+📧 Email me 👉: **sushilkumarduug@gmail.com** for collaboration, Data Analytics projects, or full-time opportunities.
 
 - 🔭 **I’m currently working on:** End-to-End Data Analytics Projects using Excel, SQL, Python, and Power BI.
 - 🌱 **I'm currently learning:** SQL, Power BI, Python (Pandas, NumPy), and Data Visualization.
